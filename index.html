@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Telegram</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at top,#123a6d 0,#071a36 48%,#030b1d 100%);font-family:Georgia,'Times New Roman',serif;color:#fff;padding:24px}
+.banner{width:min(680px,100%);text-align:center;padding:54px 30px 48px;border:2px solid #d4af37;border-radius:24px;background:linear-gradient(160deg,rgba(10,35,75,.96),rgba(3,15,38,.98));box-shadow:0 24px 70px rgba(0,0,0,.55),inset 0 0 0 6px rgba(212,175,55,.08),0 0 34px rgba(212,175,55,.22)}
+.crown{font-size:42px;color:#f5d76e;text-shadow:0 0 18px rgba(245,215,110,.65)}
+h1{margin:12px 0 10px;font-size:clamp(34px,7vw,56px);letter-spacing:.04em;color:#f7e08a;text-transform:uppercase}
+p{margin:0 auto 28px;max-width:520px;font-family:Arial,sans-serif;font-size:17px;line-height:1.6;color:#dbe7ff}
+.timer{margin:0 auto 26px;display:inline-block;min-width:210px;padding:12px 24px;border:1px solid rgba(212,175,55,.75);border-radius:999px;background:rgba(0,0,0,.28);color:#ffe98a;font-family:Arial,sans-serif;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.timer strong{display:block;margin-top:4px;font-size:34px;letter-spacing:.12em;color:#fff}
+.join{display:inline-block;padding:18px 42px;border-radius:999px;background:linear-gradient(180deg,#ffe98a,#d4af37 55%,#a97f16);color:#071a36;font-family:Arial,sans-serif;font-size:20px;font-weight:800;letter-spacing:.03em;text-decoration:none;box-shadow:0 12px 34px rgba(212,175,55,.42);animation:blink 1s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.join{animation:none}}
+</style>
+</head>
+<body>
+<main class="banner">
+<div class="crown" aria-hidden="true">&#10022;</div>
+<h1>Premium Access</h1>
+<p>Join our exclusive Telegram channel now. Your invitation is ready &mdash; tap the button below to continue.</p>
+<div class="timer" aria-live="polite">Offer ends in<strong id="countdown">05:00</strong></div>
+<br>
+<a class="join" href="https://t.me/+4ustGECmwUZmNzE1">Join Telegram</a>
+</main>
+<script>
+let seconds=300;const el=document.getElementById('countdown');setInterval(()=>{seconds=seconds>0?seconds-1:300;el.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');},1000);
+</script>
+</body>
+</html>
